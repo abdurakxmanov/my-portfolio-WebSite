@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Abdurauf — Portfolio</title>
+  <meta name="description" content="Abdurauf — Frontend developer, portfolio, loyihalar va aloqa.">
+<meta name="keywords" content="Abdurauf, portfolio, frontend, web dasturchi, Namangan">
+<meta name="author" content="Abdurauf">
+  <meta name="description" content="Abdurauf — Frontend developer portfoliysi" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Bosh sahifa">
+      <svg class="brand-mark" width="28" height="28" viewBox="0 0 48 48" aria-hidden="true">
+        <defs>
+          <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#38bdf8"/>
+            <stop offset="100%" stop-color="#22d3ee"/>
+          </linearGradient>
+        </defs>
+        <rect x="2" y="2" width="44" height="44" rx="10" fill="url(#g)"/>
+        <path d="M14 30 L24 12 L34 30 L24 36 Z" fill="#0f172a" opacity="0.95"/>
+      </svg>
+      <span class="brand-text">Abdurauf</span>
+    </a>
+
+    <nav class="nav" id="nav">
+      <a href="#home">Bosh sahifa</a>
+      <a href="#projects">Loyihalar</a>
+      <a href="#stack">Texnologiyalar</a>
+      <a href="#contact">Aloqa</a>
+    </nav>
+
+    <div class="socials">
+      <!-- Telefon (klik-da qo‘ng‘iroq) -->
+      <a class="phone" href="tel:+998991234567" title="Qo‘ng‘iroq qilish">+998 (95) 777-47-14</a>
+      <!-- Telegram -->
+      <a class="icon" href="https://t.me/Emulator_Developer" target="_blank" rel="noopener" aria-label="Telegram">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9.036 15.804l-.377 5.314c.54 0 .773-.232 1.054-.51l2.53-2.43 5.244 3.84c.962.53 1.646.252 1.91-.89l3.46-16.21.003-.003c.308-1.432-.517-1.99-1.457-1.64L1.63 9.39c-1.39.54-1.368 1.314-.237 1.666l5.35 1.67L19.62 5.86c.61-.41 1.166-.19.71.22L9.036 15.804z" fill="currentColor"/></svg>
+      </a>
+      <!-- Instagram -->
+      <a class="icon" href="https://instagram.com/abdurakxmanov____01" target="_blank" rel="noopener" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 1.17.055 1.97.24 2.43.405.61.22 1.045.482 1.5.937.455.455.717.89.937 1.5.165.46.35 1.26.405 2.43.058 1.266.07 1.646.07 4.85s-.012 3.584-.07 4.85c-.055 1.17-.24 1.97-.405 2.43-.22.61-.482 1.045-.937 1.5-.455.455-.89.717-1.5.937-.46.165-1.26.35-2.43.405-1.266.058-1.646.07-4.85.07s-3.584-.012-4.85-.07c-1.17-.055-1.97-.24-2.43-.405-.61-.22-1.045-.482-1.5-.937-.455-.455-.717-.89-.937-1.5-.165-.46-.35-1.26-.405-2.43C2.175 15.584 2.163 15.204 2.163 12s.012-3.584.07-4.85c.055-1.17.24-1.97.405-2.43.22-.61.482-1.045.937-1.5.455-.455.89-.717 1.5-.937.46-.165 1.26-.35 2.43-.405C8.416 2.175 8.796 2.163 12 2.163zm0 1.622c-3.15 0-3.517.012-4.75.068-.99.046-1.528.21-1.884.35-.474.184-.81.404-1.164.758-.354.354-.574.69-.758 1.163-.14.357-.304.895-.35 1.885-.056 1.233-.068 1.6-.068 4.75s.012 3.517.068 4.75c.046.99.21 1.528.35 1.884.184.474.404.81.758 1.164.354.354.69.574 1.163.758.357.14.895.304 1.885.35 1.233.056 1.6.068 4.75.068s3.517-.012 4.75-.068c.99-.046 1.528-.21 1.884-.35.474-.184.81-.404 1.164-.758.354-.354.574-.69.758-1.163.14-.357.304-.895.35-1.885.056-1.233.068-1.6.068-4.75s-.012-3.517-.068-4.75c-.046-.99-.21-1.528-.35-1.884a3.35 3.35 0 0 0-.758-1.164 3.35 3.35 0 0 0-1.163-.758c-.357-.14-.895-.304-1.885-.35-1.233-.056-1.6-.068-4.75-.068zm0 3.243a6.972 6.972 0 1 1 0 13.944 6.972 6.972 0 0 1 0-13.944zm0 1.622a5.35 5.35 0 1 0 0 10.7 5.35 5.35 0 0 0 0-10.7zm5.58-.93a1.63 1.63 0 1 1-3.26 0 1.63 1.63 0 0 1 3.26 0z" fill="currentColor"/></svg>
+      </a>
+    </div>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Menyu">
+      <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+    </button>
+  </header>
+
+  <!-- Hero: full-bleed -->
+  <section id="home" class="hero">
+    <div class="hero__content">
+      <h1 class="hero__title">Salom, men <span class="accent">Abdurauf</span> — Frontend developer</h1>
+      <p class="hero__subtitle">Yagona, to‘liq ekranli va moslashuvchan veb yechimlar.</p>
+      <div class="hero__cta">
+        <a class="btn btn--primary" href="#projects">Loyihalar</a>
+        <a class="btn btn--ghost" href="#contact">Bog‘lanish</a>
+      </div>
+    </div>
+    <video class="hero__bg" autoplay muted loop playsinline poster="media/cover.jpg">
+      <source src="media/cover.mp4" type="video/mp4"/>
+    </video>
+    <div class="hero__overlay"></div>
+  </section>
+
+  <!-- Projects (3 ta) -->
+  <section id="projects" class="section section--wide">
+    <div class="section__head">
+      <h2>Oxirgi 3 loyiha</h2>
+      <p class="section__desc">Minimal, tezkor, to‘liq-bleed maket.</p>
+    </div>
+
+    <div class="projects-grid">
+      <article class="project">
+        <div class="project__media"><img src="assets/image.png" alt="Loyiha 1" loading="lazy"></div>
+        <div class="project__body">
+          <h3>1 Lyixa Uzum market</h3>
+          <p>figma dizayini buyicha responsiv dizayn clone.Html, Css</p>
+          <a class="project__link" href="https://loyixa-git-main-abdurakxmanov-01s-projects.vercel.app/" target="_blank" rel="noopener">Ko‘rish</a>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project__media"><img src="https://res.garmin.com/shared/emea/2411/22476/en_AU/76146-homebanner-lg.jpg" alt="Loyiha 2" loading="lazy"></div>
+        <div class="project__body">
+          <h3>2 Loyixa soat do'koni</h3>
+          <p>To‘liq ekran hero, silliq animatsiyalar.</p>
+          <a class="project__link" href="https://soat-do-koni-git-main-abdurakxmanov-01s-projects.vercel.app/" target="_blank" rel="noopener">Ko‘rish</a>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project__media"><img src="https://www.kitchenaid.com/is/image/content/dam/business-unit/kitchenaid/en-us/marketing-content/site-assets/page-content/pinch-of-help/how-to-make-juice-in-a-blender/make-juice-blender-Masthead.jpg?fit=constrain&fmt=jpg&wid=2875" alt="Loyiha 3" loading="lazy"></div>
+        <div class="project__body">
+          <h3>3 Loyixa Juice</h3>
+          <p>Silliq ishlovchi animatsiyalik web-site.</p>
+          <a class="project__link" href="https://juice-web-design-git-main-abdurakxmanov-01s-projects.vercel.app/" target="_blank" rel="noopener">Ko‘rish</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Stack -->
+  <section id="stack" class="section">
+    <div class="section__head">
+      <h2>Texnologiyalar</h2>
+      <p class="section__desc">HTML, CSS, JS, Responsive, Accessibility, Performance.</p>
+    </div>
+    <ul class="stack-list">
+      <li>HTML5</li><li>CSS3 (Grid/Flex)</li><li>JavaScript (ES6+)</li>
+      <li>Responsive/Media</li><li>Git/GitHub</li><li>Performance</li>
+    </ul>
+  </section>
+
+  <!-- Contact (Telegramga yuboradi) -->
+  <section id="contact" class="section section--contact">
+    <div class="section__head">
+      <h2>Bog‘lanish</h2>
+      <p class="section__desc">Quyidagi forma orqali yozing — xabarim Telegram’ga keladi.</p>
+    </div>
+
+    <form id="contactForm" novalidate>
+      <div class="form-row">
+        <label for="name">Ism Familiya</label>
+        <input type="text" id="name" name="name" placeholder="Ism familiyangiz" required minlength="3" />
+      </div>
+
+      <div class="form-row">
+        <label for="phone">Telefon raqam</label>
+        <input type="tel" id="phone" name="phone" placeholder="+998 (__) ___-__-__" required inputmode="tel" />
+      </div>
+
+      <div class="form-row">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="email@example.com" required />
+      </div>
+
+      <div class="form-row">
+        <label for="purpose">Maqsad</label>
+        <select id="purpose" name="purpose" required>
+          <option value="" selected disabled>Tanlang…</option>
+          <option>Veb sayt buyurtma</option>
+          <option>UI/UX dizayn</option>
+          <option>Maslahat (konsultatsiya)</option>
+          <option>Boshqa</option>
+        </select>
+      </div>
+
+      <div class="form-row">
+        <label for="message">Xabar</label>
+        <textarea id="message" name="message" placeholder="Qisqacha yozing…" required rows="5"></textarea>
+      </div>
+
+      <button id="submitBtn" class="btn btn--primary" type="submit">Yuborish</button>
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+    </form>
+
+    <div class="contact-direct">
+      <a class="btn btn--ghost" href="https://t.me/Emulator_Developer" target="_blank" rel="noopener">Telegram’da yozish</a>
+      <a class="btn btn--ghost" href="https://instagram.com/abdurakxmanov____01" target="_blank" rel="noopener">Instagram</a>
+      <a class="btn btn--ghost" href="tel:+998957774714">Qo‘ng‘iroq qilish</a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p>© 2025 Abdurauf. Barcha huquqlar himoyalangan.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
